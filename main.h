@@ -1,6 +1,6 @@
 /*
 	Author: Kalo damai(Prasanna Timsina)
-	I am on tinder, find me and feel free to criticize whatever this is;) 
+	I am on tinder, find me and feel free to criticize this slop;) 
 */
 
 
